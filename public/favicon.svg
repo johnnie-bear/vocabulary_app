@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#1C1917" />
+  <!-- Stacked Flashcards -->
+  <rect x="116" y="136" width="280" height="252" rx="32" fill="#44403C" transform="rotate(-6 256 262)" />
+  <rect x="116" y="128" width="280" height="252" rx="32" fill="#FAF8F5" />
+  <!-- Accent bookmark ribbon -->
+  <path d="M324 128H364V192L344 176L324 192V128Z" fill="#D97706" />
+  <!-- Stylized V letter & lines -->
+  <path
+    d="M172 204L214 316H236L278 204H254L225 286L196 204H172Z"
+    fill="#1C1917"
+  />
+  <rect x="172" y="336" width="168" height="12" rx="6" fill="#D6D3D1" />
+  <rect x="292" y="246" width="56" height="14" rx="7" fill="#A8A29E" />
+  <rect x="292" y="274" width="42" height="14" rx="7" fill="#D6D3D1" />
+</svg>
